@@ -1,7 +1,7 @@
 ```javascript
 //on windows, the web server needs to run with administrative privilages, since it needs to open a port
 if(Window.IsAdministrator()){
-	var webServer = new app.createWebServer({
+	var webServer = Server.create({
 		IP:"*", //bind to all ip addresses
 		Port:8998, 
 		events : {
