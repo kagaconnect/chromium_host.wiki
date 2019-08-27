@@ -1,1 +1,1 @@
-Welcome to the chromium_host wiki!
+Welcome to the Chromium Host wiki!
