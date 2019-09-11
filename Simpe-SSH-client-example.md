@@ -1,5 +1,5 @@
 ```javascript
-        //TODO : add shell support for linux and windows
+        //TODO : add shell and execute support for linux and windows
 	var ssh_client = SshClient.create("127.0.0.1",22,"test_person");
 	ssh_client.addPasswordAuthentication("1234");
 	ssh_client.onHostKeyReceived(function(hotkey){
